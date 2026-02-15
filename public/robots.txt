@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lanco-plumbing.siteflip.dev/sitemap.xml
